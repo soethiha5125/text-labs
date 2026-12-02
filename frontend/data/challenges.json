@@ -1,0 +1,33 @@
+[
+  {
+    "id": "count-repeated-paths",
+    "lessonId": "sort-uniq",
+    "title": "Find the most-requested path",
+    "scenario": "A small request-path sample was extracted from an access log. Identify which path appears most often and how many times it occurs.",
+    "instructions": [
+      "Use the supplied requests.txt sample.",
+      "Combine sort and uniq to count repeated paths.",
+      "Determine the path with the largest count."
+    ],
+    "sampleFiles": [
+      {
+        "name": "requests.txt",
+        "content": "/products\n/\n/products\n/login\n/products\n"
+      }
+    ],
+    "difficulty": "beginner",
+    "expectedOutcome": "The /products path is the most frequent and appears three times.",
+    "hints": [
+      "First, put identical request paths next to one another.",
+      "uniq -c counts each group of adjacent duplicate lines.",
+      "Sort the counted output numerically in reverse order to put the largest count first."
+    ],
+    "solution": {
+      "summary": "Sort the paths, count each group, then rank the counts.",
+      "commands": [
+        "sort requests.txt | uniq -c | sort -nr"
+      ],
+      "explanation": "The first sort groups identical paths. uniq -c counts each group. The final numeric reverse sort places the largest count at the top, showing /products with a count of three."
+    }
+  }
+]
