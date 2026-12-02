@@ -1,0 +1,44 @@
+[
+  {
+    "id": "sort-uniq",
+    "day": 3,
+    "title": "Sort and count unique lines",
+    "objectives": [
+      "Sort text lines into a predictable order.",
+      "Use uniq to collapse or count adjacent duplicate lines.",
+      "Combine sort and uniq to summarize repeated values."
+    ],
+    "explanation": "sort orders input lines. uniq compares neighboring lines, so sort first when duplicates may be scattered throughout a file. Use uniq -c to prefix each distinct line with its count.",
+    "syntax": [
+      "sort [options] [file...]",
+      "uniq [options] [input [output]]",
+      "sort file.txt | uniq -c"
+    ],
+    "examples": [
+      {
+        "command": "sort names.txt",
+        "explanation": "Print the lines of names.txt in sorted order."
+      },
+      {
+        "command": "sort names.txt | uniq",
+        "explanation": "Group identical lines, then keep one copy of each."
+      },
+      {
+        "command": "sort names.txt | uniq -c",
+        "explanation": "Count each group of identical lines."
+      }
+    ],
+    "commonMistakes": [
+      "Running uniq on unsorted input and expecting non-adjacent duplicates to be combined.",
+      "Forgetting that uniq -c counts adjacent groups rather than searching the whole file.",
+      "Assuming the count output is ranked; use a numeric sort when ranking is needed."
+    ],
+    "productionUseCases": [
+      "Find the most frequent URL or status code in a web access log.",
+      "Count repeated event names in exported application logs."
+    ],
+    "challengeIds": [
+      "count-repeated-paths"
+    ]
+  }
+]

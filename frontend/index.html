@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111827">
+    <meta name="description" content="A hands-on roadmap for learning Linux text-processing.">
+    <title>Linux Text Lab</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script type="module" src="./dist/main.js"></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Main navigation">
+        <a class="brand" href="./" aria-label="Linux Text Lab home">
+          <span class="brand-mark" aria-hidden="true">&gt;_</span>
+          <span>text<span class="brand-light">lab</span></span>
+        </a>
+        <div class="nav-label">WORKSPACE</div>
+        <nav aria-label="Workspace navigation">
+          <button class="nav-link nav-link-active" type="button" data-view="dashboard" aria-controls="view-dashboard" aria-current="page">
+            <span class="nav-icon" aria-hidden="true">▦</span> Dashboard
+          </button>
+          <button class="nav-link" type="button" data-view="lessons" aria-controls="view-lessons">
+            <span class="nav-icon" aria-hidden="true">▤</span> Lessons
+          </button>
+          <button class="nav-link" type="button" data-view="challenges" aria-controls="view-challenges">
+            <span class="nav-icon" aria-hidden="true">◇</span> Challenges
+          </button>
+          <button class="nav-link nav-link-placeholder" type="button" disabled>
+            <span class="nav-icon" aria-hidden="true">⌁</span> Terminal
+            <span class="nav-placeholder">SOON</span>
+          </button>
+        </nav>
+        <div class="sidebar-note">
+          <span class="note-icon" aria-hidden="true">⌘</span>
+          <p>Small commands.<br>Powerful habits.</p>
+        </div>
+        <div class="sidebar-footer">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>Local workspace</span>
+        </div>
+      </aside>
+
+      <main id="dashboard" class="main-content">
+        <div id="view-dashboard" class="view-panel" data-view-panel="dashboard">
+        <header class="topbar">
+          <div class="breadcrumb">Workspace <span aria-hidden="true">/</span> <strong>Dashboard</strong></div>
+          <div class="topbar-tag"><span aria-hidden="true">◉</span> YOUR LEARNING SPACE</div>
+        </header>
+
+        <section class="welcome-section" aria-labelledby="welcome-title">
+          <div class="welcome-copy">
+            <p class="eyebrow"><span class="eyebrow-line"></span> YOUR LINUX JOURNEY</p>
+            <h1 id="welcome-title">Make text work<br>for <span>you.</span></h1>
+            <p class="welcome-description">A practical path from the command line basics to confidently shaping text with Linux tools.</p>
+            <a class="primary-link" href="#roadmap">Explore your roadmap <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="terminal-art" aria-hidden="true">
+            <div class="terminal-window">
+              <div class="terminal-bar"><i></i><i></i><i></i><span>~/text-lab</span></div>
+              <div class="terminal-code">
+                <p><span class="prompt">$</span> cat words.txt</p>
+                <p class="code-muted">learn by doing</p>
+                <p><span class="prompt">$</span> <span class="command">grep</span> "doing" words.txt</p>
+                <p class="code-result">learn by doing</p>
+                <p><span class="prompt">$</span> <span class="cursor"></span></p>
+              </div>
+            </div>
+            <div class="art-orbit orbit-one"></div>
+            <div class="art-orbit orbit-two"></div>
+            <span class="art-spark spark-one">✳</span>
+            <span class="art-spark spark-two">+</span>
+          </div>
+        </section>
+
+        <section class="overview-section" aria-label="Learning overview">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">AT A GLANCE</p>
+              <h2>Your progress</h2>
+            </div>
+            <span class="phase-pill"><span></span> PHASE 1 · THE FOUNDATIONS</span>
+          </div>
+          <div class="overview-grid">
+            <article class="progress-card">
+              <div class="progress-topline">
+                <div>
+                  <p class="card-label">ROADMAP COMPLETION</p>
+                  <p class="progress-value"><span id="completed-count">—</span><span class="progress-total"> / <span id="total-count">—</span> days</span></p>
+                </div>
+                <div class="progress-icon" aria-hidden="true">↗</div>
+              </div>
+              <div class="progress-track" role="progressbar" aria-label="Roadmap completion" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0">
+                <div id="progress-fill" class="progress-fill"></div>
+              </div>
+              <div class="progress-caption"><span>Keep your momentum going</span><strong id="progress-percent">—%</strong></div>
+            </article>
+            <article class="next-card">
+              <div class="next-card-top"><span class="next-icon" aria-hidden="true">✦</span><span class="card-label">UP NEXT</span><span class="next-marker">NEXT STEP</span></div>
+              <p id="next-day" class="next-day">Loading roadmap…</p>
+              <p id="next-title" class="next-title"></p>
+              <a id="continue-learning" href="#day-3" class="text-link"><span id="continue-label">Continue to Day 3</span> <span aria-hidden="true">→</span></a>
+            </article>
+          </div>
+        </section>
+
+        <section id="roadmap" class="roadmap-section" aria-labelledby="roadmap-title">
+          <div class="section-heading roadmap-heading">
+            <div>
+              <p class="eyebrow">10 DAYS · ONE SKILL AT A TIME</p>
+              <h2 id="roadmap-title">Your learning path</h2>
+            </div>
+            <span id="roadmap-count" class="roadmap-count">Loading roadmap</span>
+          </div>
+          <div id="roadmap-list" class="roadmap-list" aria-live="polite">
+            <p class="loading-message">Loading your learning path…</p>
+          </div>
+          <p id="roadmap-error" class="error-message" role="alert" hidden></p>
+        </section>
+
+        <footer class="page-footer">
+          <span>Built for curious minds and the command line.</span>
+          <span><span class="footer-dot"></span> LEARN AT YOUR OWN PACE</span>
+        </footer>
+        </div>
+
+        <section id="view-lessons" class="view-panel content-view" data-view-panel="lessons" aria-labelledby="lessons-title" hidden>
+          <header class="topbar">
+            <div class="breadcrumb">Workspace <span aria-hidden="true">/</span> <strong>Lessons</strong></div>
+            <div class="topbar-tag"><span aria-hidden="true">◉</span> LEARNING LIBRARY</div>
+          </header>
+          <div class="viewer-intro">
+            <p class="eyebrow"><span class="eyebrow-line"></span> LEARN THE TOOLKIT</p>
+            <h1 id="lessons-title">Lessons</h1>
+            <p>Explore focused explanations, syntax, examples, and practical use cases.</p>
+          </div>
+          <div class="learning-layout">
+            <nav id="lesson-list" class="content-list" aria-label="Available lessons">
+              <p class="loading-message">Loading lessons…</p>
+            </nav>
+            <article id="lesson-detail" class="content-detail" aria-live="polite">
+              <p class="muted-note">Choose a lesson to begin.</p>
+            </article>
+          </div>
+          <p id="lesson-error" class="error-message" role="alert" hidden></p>
+        </section>
+
+        <section id="view-challenges" class="view-panel content-view" data-view-panel="challenges" aria-labelledby="challenges-title" hidden>
+          <header class="topbar">
+            <div class="breadcrumb">Workspace <span aria-hidden="true">/</span> <strong>Challenges</strong></div>
+            <div class="topbar-tag"><span aria-hidden="true">◉</span> PRACTICE BY DOING</div>
+          </header>
+          <div class="viewer-intro">
+            <p class="eyebrow"><span class="eyebrow-line"></span> PUT YOUR SKILLS TO WORK</p>
+            <h1 id="challenges-title">Challenges</h1>
+            <p>Work through a scenario, reveal hints one step at a time, and request a solution when you need it.</p>
+          </div>
+          <div class="learning-layout">
+            <nav id="challenge-list" class="content-list" aria-label="Available challenges">
+              <p class="loading-message">Loading challenges…</p>
+            </nav>
+            <article id="challenge-detail" class="content-detail" aria-live="polite">
+              <p class="muted-note">Choose a challenge to begin.</p>
+            </article>
+          </div>
+          <p id="challenge-error" class="error-message" role="alert" hidden></p>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

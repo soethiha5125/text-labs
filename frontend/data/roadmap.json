@@ -1,0 +1,65 @@
+{
+  "title": "Linux Text Lab: 10-Day Roadmap",
+  "days": [
+    {
+      "day": 1,
+      "title": "grep, egrep, wc, head, tail",
+      "summary": "Search, count, and inspect text with essential line-oriented tools.",
+      "status": "completed"
+    },
+    {
+      "day": 2,
+      "title": "cut, tr, column",
+      "summary": "Extract, translate, and align fields in text output.",
+      "status": "completed"
+    },
+    {
+      "day": 3,
+      "title": "sort, uniq",
+      "summary": "Sort lines and identify or count unique values.",
+      "status": "next"
+    },
+    {
+      "day": 4,
+      "title": "xargs and pipelines",
+      "summary": "Pass filenames and command output through practical pipelines.",
+      "status": "upcoming"
+    },
+    {
+      "day": 5,
+      "title": "sed fundamentals",
+      "summary": "Use sed for basic stream editing and substitutions.",
+      "status": "upcoming"
+    },
+    {
+      "day": 6,
+      "title": "Advanced sed",
+      "summary": "Build more advanced sed expressions for text transformations.",
+      "status": "upcoming"
+    },
+    {
+      "day": 7,
+      "title": "awk fundamentals",
+      "summary": "Process fields and records with foundational awk patterns.",
+      "status": "upcoming"
+    },
+    {
+      "day": 8,
+      "title": "Advanced awk",
+      "summary": "Use richer awk logic to analyze and report on structured text.",
+      "status": "upcoming"
+    },
+    {
+      "day": 9,
+      "title": "paste and join",
+      "summary": "Combine related text files by lines and matching fields.",
+      "status": "upcoming"
+    },
+    {
+      "day": 10,
+      "title": "Integrated production log investigation",
+      "summary": "Apply the text-processing toolkit to a realistic production log investigation.",
+      "status": "upcoming"
+    }
+  ]
+}
